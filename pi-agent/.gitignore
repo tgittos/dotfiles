@@ -1,0 +1,9 @@
+/*
+!/.gitignore
+!/settings.json
+!/models.json
+!/agents/
+!/extensions/
+/extensions/*
+!/extensions/btw/
+!/extensions/herdr-agent-state.ts
