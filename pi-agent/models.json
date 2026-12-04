@@ -1,3 +1,46 @@
 {
-  "providers": {}
+  "$schema": "https://pi.dev/schemas/models.schema.json",
+  "providers": {
+    "omlx-qwen4": {
+      "name": "oMLX (Qwen 4, local)",
+      "baseUrl": "http://127.0.0.1:17801/v1",
+      "api": "openai-completions",
+      "apiKey": "omlx-local",
+      "models": [
+        {
+          "id": "mlx-community--Qwen4-35B-A3B-4bit",
+          "name": "Qwen 4 35B-A3B (oMLX 4-bit, local)",
+          "reasoning": true,
+          "input": ["text", "image"],
+          "contextWindow": 262144,
+          "maxTokens": 32768,
+          "thinkingLevelMap": {
+            "minimal": "low",
+            "low": "low",
+            "medium": "high",
+            "high": "high",
+            "xhigh": "xhigh"
+          },
+          "compat": {
+            "maxTokensField": "max_tokens",
+            "supportsReasoningEffort": false,
+            "supportsUsageInStreaming": true,
+            "thinkingFormat": "qwen-chat-template"
+          },
+          "samplingParams": {
+            "temperature": 1.0,
+            "top_p": 0.95,
+            "top_k": 20
+          },
+          "samplingParamsByThinkingLevel": {
+            "off": {
+              "temperature": 0.7,
+              "top_p": 0.8,
+              "presence_penalty": 1.5
+            }
+          }
+        }
+      ]
+    }
+  }
 }
