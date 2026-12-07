@@ -41,6 +41,26 @@
           }
         }
       ]
+    },
+    "omlx-inkling": {
+      "name": "oMLX (Inkling 2, local)",
+      "baseUrl": "http://127.0.0.1:17801/v1",
+      "api": "openai-completions",
+      "apiKey": "omlx-local",
+      "models": [
+        {
+          "id": "thinkingmachines--Inkling-2-Mini",
+          "name": "Inkling 2 Mini (oMLX NVFP4, local)",
+          "reasoning": true,
+          "input": ["text", "image"],
+          "contextWindow": 1048576,
+          "maxTokens": 32768,
+          "compat": {
+            "maxTokensField": "max_tokens",
+            "supportsUsageInStreaming": true
+          }
+        }
+      ]
     }
   }
 }
