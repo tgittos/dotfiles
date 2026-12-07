@@ -5,6 +5,7 @@
 | `.vimrc`, `.vim/` | `~/.vimrc`, `~/.vim` | Vim config, Pathogen |
 | `.claude/agents/` | `~/.claude/agents` | Claude Code subagents |
 | `pi-agent/` | `~/.pi/agent` | [pi](https://pi.dev) agent config |
+| `pi-agent/skills/` | `~/.pi/agent/skills`, and per skill `~/.claude/skills/<name>` | Skills shared by pi and Claude Code |
 
 ## Install
 
@@ -14,6 +15,7 @@ ln -s ~/src/dotfiles/.vimrc ~/.vimrc
 ln -s ~/src/dotfiles/.vim ~/.vim
 mkdir -p ~/.claude && ln -s ~/src/dotfiles/.claude/agents ~/.claude/agents
 mkdir -p ~/.pi && ln -s ~/src/dotfiles/pi-agent ~/.pi/agent
+mkdir -p ~/.claude/skills && ln -s ~/src/dotfiles/pi-agent/skills/design-process ~/.claude/skills/design-process
 ```
 
 Then install pi, and:
@@ -37,3 +39,5 @@ git update-index --skip-worktree pi-agent/settings.json
 ```
 
 Subagents come from the `tgittos/pi-subagent` fork. Pull upstream changes with `gh repo sync tgittos/pi-subagent`, then `pi update --extensions`.
+
+`design-process` generates images with `draw-things-cli`. Install it with `brew install drawthingsai/draw-things/draw-things-cli`, then `draw-things-cli models ensure --model flux_2_klein_4b_q6p.ckpt`.

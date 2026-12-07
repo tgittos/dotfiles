@@ -7,3 +7,4 @@
 /extensions/*
 !/extensions/btw/
 !/extensions/herdr-agent-state.ts
+!/skills/
