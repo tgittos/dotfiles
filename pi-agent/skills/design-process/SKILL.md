@@ -1,6 +1,6 @@
 ---
 name: design-process
-description: Use whenever the user asks to design, mock up, prototype, restyle or build anything visual — a website, landing page, app screen, dashboard, component, artifact, poster or deck. Enforces a real design process: several divergent directions with real imagery, each rendered and looked at as screenshots, critique, and repeated revision before anything is handed over.
+description: "Use whenever the user asks to design, mock up, prototype, restyle or build anything visual — a website, landing page, app screen, dashboard, component, artifact, poster or deck. Enforces a real design process: several divergent directions with real imagery, each rendered and looked at as screenshots, critique, and repeated revision before anything is handed over."
 ---
 
 # Design process
